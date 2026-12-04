@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #e6ddff;
+            text-align: center;
+        }
+
+        .container {
+            background-color: white;
+            width: 300px;
+            margin: 100px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #673ab7;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid #b39ddb;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #673ab7;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #4527a0;
+        }
+
+        #message {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Event Registration</h2>
+
+        <form onsubmit="register(event)">
+
+            <input type="text" placeholder="Enter Name" required>
+
+            <input type="password" placeholder="Enter Password" required>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function register(event) {
+            event.preventDefault();
+            document.getElementById("message").innerHTML =
+                "Registration Successful!";
+        }
+    </script>
+
+</body>
+</html>
